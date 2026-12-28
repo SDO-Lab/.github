@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="228" viewBox="0 0 1080 228" role="img" aria-labelledby="name detail" font-family="Arial, Helvetica, sans-serif">
+<title id="name">Lane 1 · Recorded spikes by tick</title><desc id="detail">The recording contains 701 spikes over ticks 35–68. Activity peaked at 110 spikes on tick 42.</desc>
+<defs><linearGradient id="platinum" x2="0" y2="100%"><stop stop-color="#dfecfa"/><stop offset="1" stop-color="#6c8dad"/></linearGradient></defs>
+<rect x="1" y="1" width="1078" height="226" rx="18" fill="#080c12" stroke="#293542" stroke-width="2"/>
+<path d="M37 49h10l6-14 8 25 6-16 5 5h10" stroke="#ff6c30" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M267 30v168" stroke="#2b3846" stroke-width="1.5"/>
+<text x="96" y="56" font-size="22" font-weight="600" text-anchor="start" fill="#adc0d6" font-family="DejaVu Sans Mono, monospace">LANE 1</text>
+<text x="32" y="138" font-size="80" font-weight="700" text-anchor="start" fill="#f3f6fa">701</text>
+<text x="37" y="185" font-size="23" font-weight="400" text-anchor="start" fill="#c4d2e3">spikes in 34 ticks</text>
+<path d="M296 163H1048" fill="none" stroke="#415268" stroke-width="1.5"/>
+<path d="M296 108H1048" fill="none" stroke="#263444" stroke-width="1.5" stroke-dasharray="3 7"/>
+<path d="M296 52.999999999999986H1048" fill="none" stroke="#263444" stroke-width="1.5" stroke-dasharray="3 7"/>
+<g><title>Tick 35 · 0</title>
+<rect x="301.5" y="163" width="13" height="1" rx="0" fill="#71859d"/>
+</g>
+<text x="308" y="198" font-size="19" font-weight="400" text-anchor="middle" fill="#b3c5d8" font-family="DejaVu Sans Mono, monospace">35</text>
+<g><title>Tick 36 · 76</title>
+<rect x="323.5" y="79.4" width="13" height="83.6" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 37 · 4</title>
+<rect x="345.5" y="158.6" width="13" height="4.4" rx="2.2" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 38 · 10</title>
+<rect x="367.5" y="152" width="13" height="11" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 39 · 11</title>
+<rect x="389.5" y="150.9" width="13" height="12.1" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 40 · 31</title>
+<rect x="411.5" y="128.9" width="13" height="34.1" rx="3" fill="url(#platinum)"/>
+</g>
+<text x="418" y="198" font-size="19" font-weight="400" text-anchor="middle" fill="#b3c5d8" font-family="DejaVu Sans Mono, monospace">40</text>
+<g><title>Tick 41 · 7</title>
+<rect x="433.5" y="155.3" width="13" height="7.7" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 42 · 110</title>
+<rect x="455.5" y="42" width="13" height="121" rx="3" fill="#ff773b"/>
+</g>
+<text x="462" y="198" font-size="19" font-weight="400" text-anchor="middle" fill="#ff773b" font-family="DejaVu Sans Mono, monospace">42</text>
+<g><title>Tick 43 · 1</title>
+<rect x="477.5" y="161.9" width="13" height="1.1" rx="0.55" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 44 · 3</title>
+<rect x="499.5" y="159.7" width="13" height="3.3" rx="1.65" fill="url(#platinum)"/>
+</g>
+<text x="506" y="198" font-size="19" font-weight="400" text-anchor="middle" fill="#b3c5d8" font-family="DejaVu Sans Mono, monospace">44</text>
+<g><title>Tick 45 · 39</title>
+<rect x="521.5" y="120.1" width="13" height="42.9" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 46 · 0</title>
+<rect x="543.5" y="163" width="13" height="1" rx="0" fill="#71859d"/>
+</g>
+<g><title>Tick 47 · 29</title>
+<rect x="565.5" y="131.1" width="13" height="31.9" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 48 · 42</title>
+<rect x="587.5" y="116.8" width="13" height="46.2" rx="3" fill="url(#platinum)"/>
+</g>
+<text x="594" y="198" font-size="19" font-weight="400" text-anchor="middle" fill="#b3c5d8" font-family="DejaVu Sans Mono, monospace">48</text>
+<g><title>Tick 49 · 0</title>
+<rect x="609.5" y="163" width="13" height="1" rx="0" fill="#71859d"/>
+</g>
+<g><title>Tick 50 · 18</title>
+<rect x="631.5" y="143.2" width="13" height="19.8" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 51 · 5</title>
+<rect x="653.5" y="157.5" width="13" height="5.5" rx="2.75" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 52 · 1</title>
+<rect x="675.5" y="161.9" width="13" height="1.1" rx="0.55" fill="url(#platinum)"/>
+</g>
+<text x="682" y="198" font-size="19" font-weight="400" text-anchor="middle" fill="#b3c5d8" font-family="DejaVu Sans Mono, monospace">52</text>
+<g><title>Tick 53 · 33</title>
+<rect x="697.5" y="126.7" width="13" height="36.3" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 54 · 27</title>
+<rect x="719.5" y="133.3" width="13" height="29.7" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 55 · 2</title>
+<rect x="741.5" y="160.8" width="13" height="2.2" rx="1.1" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 56 · 0</title>
+<rect x="763.5" y="163" width="13" height="1" rx="0" fill="#71859d"/>
+</g>
+<text x="770" y="198" font-size="19" font-weight="400" text-anchor="middle" fill="#b3c5d8" font-family="DejaVu Sans Mono, monospace">56</text>
+<g><title>Tick 57 · 1</title>
+<rect x="785.5" y="161.9" width="13" height="1.1" rx="0.55" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 58 · 0</title>
+<rect x="807.5" y="163" width="13" height="1" rx="0" fill="#71859d"/>
+</g>
+<g><title>Tick 59 · 47</title>
+<rect x="829.5" y="111.3" width="13" height="51.7" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 60 · 89</title>
+<rect x="851.5" y="65.1" width="13" height="97.9" rx="3" fill="url(#platinum)"/>
+</g>
+<text x="858" y="198" font-size="19" font-weight="400" text-anchor="middle" fill="#b3c5d8" font-family="DejaVu Sans Mono, monospace">60</text>
+<g><title>Tick 61 · 0</title>
+<rect x="873.5" y="163" width="13" height="1" rx="0" fill="#71859d"/>
+</g>
+<g><title>Tick 62 · 33</title>
+<rect x="895.5" y="126.7" width="13" height="36.3" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 63 · 54</title>
+<rect x="917.5" y="103.6" width="13" height="59.4" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 64 · 0</title>
+<rect x="939.5" y="163" width="13" height="1" rx="0" fill="#71859d"/>
+</g>
+<text x="946" y="198" font-size="19" font-weight="400" text-anchor="middle" fill="#b3c5d8" font-family="DejaVu Sans Mono, monospace">64</text>
+<g><title>Tick 65 · 0</title>
+<rect x="961.5" y="163" width="13" height="1" rx="0" fill="#71859d"/>
+</g>
+<g><title>Tick 66 · 9</title>
+<rect x="983.5" y="153.1" width="13" height="9.9" rx="3" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 67 · 3</title>
+<rect x="1005.5" y="159.7" width="13" height="3.3" rx="1.65" fill="url(#platinum)"/>
+</g>
+<g><title>Tick 68 · 16</title>
+<rect x="1027.5" y="145.4" width="13" height="17.6" rx="3" fill="url(#platinum)"/>
+</g>
+<text x="1034" y="198" font-size="19" font-weight="400" text-anchor="middle" fill="#b3c5d8" font-family="DejaVu Sans Mono, monospace">68</text>
+<path d="M475 42h24" stroke="#ff773b" fill="none" stroke-width="2"/>
+<text x="507" y="49" font-size="23" font-weight="700" text-anchor="start" fill="#ff773b" font-family="DejaVu Sans Mono, monospace">110</text>
+<text x="1048" y="42" font-size="17" font-weight="400" text-anchor="end" fill="#a8bcd1" font-family="DejaVu Sans Mono, monospace">SPIKES / TICK</text>
+</svg>
